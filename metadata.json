@@ -1,0 +1,6 @@
+{
+  "name": "FreelanceHub – Freelancer Registration System",
+  "description": "Online freelancer profile registration system built with HTML5, CSS3, JavaScript, jQuery, and PHP featuring client-side and server-side validation, secure resume uploads, and a session-backed confirmation profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
